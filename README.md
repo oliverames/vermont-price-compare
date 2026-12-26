@@ -1,5 +1,7 @@
 <h1 align="center">Vermont Price Compare</h1>
 
+> **Archived.** I'm not working on this project anymore.
+
 <p align="center">
   <strong>Search provider-published healthcare prices across Vermont from one static site.</strong>
 </p>
@@ -8,11 +10,17 @@
   <code>hospital catalogues</code> &bull; <code>procedure and billing codes</code> &bull; <code>client-side search</code>
 </p>
 
+<p align="center">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
 ---
 
-Vermont Price Compare turns provider price files into a searchable catalogue. It supports procedure names, CPT, HCPCS, DRG, revenue codes, and provider-local codes.
+Vermont Price Compare is a website for looking up what Vermont healthcare providers say a procedure costs. It turns provider price files into a searchable catalogue, and you can search by procedure name, CPT, HCPCS, DRG, revenue code or provider-local code.
 
-The private preview is live at [oliverames.github.io/vermont-price-compare](https://oliverames.github.io/vermont-price-compare/). Enter `cows` when the site asks for the preview password.
+The preview is still online at [oliverames.github.io/vermont-price-compare](https://oliverames.github.io/vermont-price-compare/) behind a preview password.
 
 > [!CAUTION]
 > The password form is a client-side preview gate, not secure access control. GitHub Pages serves static files, so visitors can inspect the password and request catalogue files directly. Do not use this gate to protect confidential data.
@@ -129,3 +137,20 @@ The committed `catalog/` directory is the GitHub Pages data source. Do not commi
 - Emergency care decisions should never depend on this site.
 
 This independent prototype is not affiliated with a healthcare provider or government agency. It does not provide medical or financial advice.
+
+---
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    Built by <a href="https://ames.consulting">Oliver Ames</a> in Vermont
+    &bull; <a href="https://github.com/oliverames">GitHub</a>
+    &bull; <a href="https://linkedin.com/in/oliverames">LinkedIn</a>
+    &bull; <a href="https://bsky.app/profile/oliverames.bsky.social">Bluesky</a>
+  </sub>
+</p>
