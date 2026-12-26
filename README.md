@@ -1,6 +1,6 @@
 <h1 align="center">Vermont Price Compare</h1>
 
-> **Archived.** I'm not working on this project anymore.
+> **Archived.** This was a demo. I built it in August 2026 to show that provider price files could be made searchable, and I didn't take it past the preview.
 
 <p align="center">
   <strong>Search provider-published healthcare prices across Vermont from one static site.</strong>
